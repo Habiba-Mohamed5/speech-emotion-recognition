@@ -1,4 +1,4 @@
-# Speech Emotion Recognition (RAVDESS, English)
+# VocalMood
 
 Recognise the emotion in an English speech clip: angry, calm, disgust, fearful,
 happy, neutral, sad, surprised. Trained and evaluated on the RAVDESS acted-speech
