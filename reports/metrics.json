@@ -1,0 +1,167 @@
+{
+  "dataset": "RAVDESS speech (1440 clips, 24 actors, 8 emotions) via Hugging Face xbgoose/ravdess",
+  "split": "speaker-independent: train actors 1-18, test actors [19, 20, 21, 22, 23, 24]",
+  "train_clips": 1080,
+  "test_clips": 360,
+  "models": {
+    "svm_rbf": {
+      "accuracy": 0.5306,
+      "macro_f1": 0.5301,
+      "fit_seconds": 0.6
+    },
+    "random_forest": {
+      "accuracy": 0.5417,
+      "macro_f1": 0.5079,
+      "fit_seconds": 3.3
+    }
+  },
+  "best_model": "svm_rbf",
+  "accuracy": 0.5306,
+  "macro_f1": 0.5301,
+  "majority_class_baseline": 0.1333,
+  "per_class": {
+    "angry": {
+      "precision": 0.6122,
+      "recall": 0.625,
+      "f1-score": 0.6186
+    },
+    "calm": {
+      "precision": 0.6078,
+      "recall": 0.6458,
+      "f1-score": 0.6263
+    },
+    "disgust": {
+      "precision": 0.4906,
+      "recall": 0.5417,
+      "f1-score": 0.5149
+    },
+    "fearful": {
+      "precision": 0.5833,
+      "recall": 0.4375,
+      "f1-score": 0.5
+    },
+    "happy": {
+      "precision": 0.3913,
+      "recall": 0.5625,
+      "f1-score": 0.4615
+    },
+    "neutral": {
+      "precision": 0.5789,
+      "recall": 0.4583,
+      "f1-score": 0.5116
+    },
+    "sad": {
+      "precision": 0.2857,
+      "recall": 0.25,
+      "f1-score": 0.2667
+    },
+    "surprised": {
+      "precision": 0.8049,
+      "recall": 0.6875,
+      "f1-score": 0.7416
+    }
+  },
+  "support": {
+    "angry": 48,
+    "calm": 48,
+    "disgust": 48,
+    "fearful": 48,
+    "happy": 48,
+    "neutral": 24,
+    "sad": 48,
+    "surprised": 48
+  },
+  "confusion": [
+    [
+      30,
+      0,
+      4,
+      4,
+      3,
+      1,
+      0,
+      6
+    ],
+    [
+      0,
+      31,
+      5,
+      1,
+      0,
+      1,
+      10,
+      0
+    ],
+    [
+      12,
+      0,
+      26,
+      1,
+      8,
+      0,
+      0,
+      1
+    ],
+    [
+      2,
+      2,
+      3,
+      21,
+      10,
+      0,
+      10,
+      0
+    ],
+    [
+      2,
+      3,
+      3,
+      7,
+      27,
+      2,
+      4,
+      0
+    ],
+    [
+      0,
+      3,
+      1,
+      0,
+      5,
+      11,
+      4,
+      0
+    ],
+    [
+      1,
+      12,
+      8,
+      1,
+      10,
+      3,
+      12,
+      1
+    ],
+    [
+      2,
+      0,
+      3,
+      1,
+      6,
+      1,
+      2,
+      33
+    ]
+  ],
+  "classes": [
+    "angry",
+    "calm",
+    "disgust",
+    "fearful",
+    "happy",
+    "neutral",
+    "sad",
+    "surprised"
+  ],
+  "feature_dim": 222
+}
